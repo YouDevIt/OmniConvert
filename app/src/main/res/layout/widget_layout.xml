@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1E1E2C"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <!-- Header layout -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingBottom="6dp">
+
+        <TextView
+            android:id="@+id/widget_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="OmniConvert 📌"
+            android:textColor="#D0BCFF"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/widget_sync_icon"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:src="@android:drawable/ic_popup_sync"
+            android:contentDescription="Refresh indicator" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1.5dp"
+        android:background="#3A3A55"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Widget rates list data rows -->
+    <LinearLayout
+        android:id="@+id/widget_content_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/widget_rate_row1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1 EUR = 1.0820 USD"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/widget_rate_row2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1 GBP = 1.2580 USD"
+            android:textColor="#A0A0B0"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Tap instructions at base -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tocca per aprire OmniConvert"
+        android:textColor="#7A7A9A"
+        android:textSize="9sp"
+        android:gravity="center_horizontal"
+        android:paddingTop="6dp" />
+
+</LinearLayout>
